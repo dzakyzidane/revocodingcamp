@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>RevoCoding Camp Store</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+
+    <!-- ── Listing view ─────────────────────────────── -->
+    <section id="view-listing">
+      <header>
+        <span class="store-name">RevoCoding Camp Store</span>
+        <input id="search-input" type="search" placeholder="Search products…" />
+        <button id="cart-icon" aria-label="Open cart">
+          🛒 <span id="cart-badge" aria-live="polite">0</span>
+        </button>
+      </header>
+      <div id="product-grid"></div>
+    </section>
+
+    <!-- ── Detail view ──────────────────────────────── -->
+    <section id="view-detail">
+      <button id="btn-back">← Back</button>
+      <div id="detail-content"></div>
+    </section>
+
+    <!-- ── Cart view ────────────────────────────────── -->
+    <section id="view-cart">
+      <div id="cart-content"></div>
+    </section>
+
+    <!-- ── Checkout view ────────────────────────────── -->
+    <section id="view-checkout">
+      <div id="checkout-content"></div>
+    </section>
+
+    <!-- ── Confirmation view ────────────────────────── -->
+    <section id="view-confirmation" role="status">
+      <div id="confirmation-content"></div>
+    </section>
+
+    <noscript>
+      <p>This app requires JavaScript to run. Please enable JavaScript in your browser settings.</p>
+    </noscript>
+
+    <script src="data.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
